@@ -116,6 +116,3 @@ Project Type: Mini Project
 Domain: Embedded Systems and IoT
 
 Institution: Dr. T. Thimmaiah Institute of Technology (TTIT)
----
-
-Developed as an individual academic mini project.
